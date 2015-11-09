@@ -1,5 +1,3 @@
-
-## Day 1
 ### Session 1: 10:45-13:00 2,15h
 ##### BioLinux and crash course to command line
 
